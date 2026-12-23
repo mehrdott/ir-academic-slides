@@ -1,8 +1,4 @@
 ir-academic-slides
-​<p align="center">
-<a href="#-english">🇬🇧 English</a>  |  <a href="#-فارسی">🇮🇷 فارسی</a>
-</p>
-​🇬🇧 English
 ​ir-academic-slides is a strict AI agent skill for generating presentation-ready academic PowerPoint (.pptx) and landscape slide PDF (.pdf) decks tailored to Iranian university standards.
 ​It enforces formal typography, minimal black-on-white aesthetics, mandatory visuals, and proper structure so you can turn papers, articles, theses, or seminar notes into defense-ready slides without messy formatting.
 ​✨ Key Features
@@ -29,7 +25,8 @@ ir-academic-slides
 ​1. Add the ir-academic-slides skill file (SKILL.md) to your AI tool (Claude Code, Cursor, Gemini, etc.).
 ​2. Provide your paper (PDF/text) and ask the model to generate your presentation using ir-academic-slides.
 ​3. Optionally specify if you want the deck in English (LTR) or Persian (RTL), and whether you need .pptx or .pdf.
-​🇮🇷 فارسی
+​<details>
+<summary><strong>🇮🇷 نسخه فارسی — برای مشاهده توضیحات فارسی کلیک کنید</strong></summary>
 ​<div dir="rtl" align="right">
 ​ir-academic-slides یک اسکیل (Skill) دقیق و استاندارد برای ساخت اسلایدهای دانشگاهی پاورپوینت (.pptx) و PDF افقی منطبق بر استانداردهای دانشگاه‌های ایران است.
 ​با استفاده از این اسکیل می‌توانید مقالات، پایان‌نامه‌ها، سمینارها و جزوات علمی را به اسلایدهای تمیز، رسمی و آماده ارائه (دفاع/کلاس) تبدیل کنید؛ بدون اینکه درگیر بهم‌ریختگی فونت، راست‌به‌چپ یا کمبود تصویر شوید.
@@ -37,7 +34,7 @@ ir-academic-slides
 ​طراحی مینیمال و رسمی: پس‌زمینه کاملاً سفید (#FFFFFF) و متن کاملاً مشکی (#000000) بدون رنگ‌های تزئینی یا گرادیان.
 ​جهت‌دهی هوشمند (RTL / LTR):
 ​ارائه‌های فارسی: کاملاً راست‌به‌چپ (RTL) با رعایت چینش درست عبارات دوزبانه (BiDi) و کوچک‌تر کردن 2 pt برای کلمات انگلیسی در متن فارسی.
-​ارائه‌های تمام‌انگلیسی: چپ‌به‌چپ (LTR) و چپ‌چین بدون نیاز به RTL.
+​ارائه‌های تمام‌انگلیسی: چپ‌به‌راست (LTR) و چپ‌چین بدون نیاز به RTL.
 ​فونت‌های استاندارد دانشگاهی:
 ​تیترهای فارسی: B Titr (یا B Nazanin بولد به عنوان جایگزین)
 ​متن بدنه فارسی: B Nazanin
@@ -58,6 +55,7 @@ ir-academic-slides
 ​2. فایل مقاله یا متن خود را بدهید و بخواهید با استفاده از اسکیل ir-academic-slides اسلایدها را بسازد.
 ​3. در صورت نیاز می‌توانید مشخص کنید که خروجی انگلیسی (LTR) باشد یا فارسی (RTL) و فرمت مورد نظرتان .pptx باشد یا .pdf.
 ​</div>
+​</details>
 ​<p align="center">
 Made for Iranian university students & researchers 🎓
 </p>
